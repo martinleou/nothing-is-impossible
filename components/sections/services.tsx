@@ -13,7 +13,7 @@ type Service = {
 
 const services: Service[] = [
   {
-    title: "SI Business Clarity Audit",
+    title: "SI Clarity Audit",
     short:
       "A focused look at where you are actually stuck — operations, bottlenecks, priorities, and opportunities. You leave knowing the highest-impact next moves.",
     detail: [
